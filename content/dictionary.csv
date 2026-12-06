@@ -1,0 +1,509 @@
+word,ipa,respelling,english,pos,category,audio_file
+mi,/mi/,MEE,"I, me",pronoun,Pronouns & determiners,audio/words/mi.mp3
+tu,/tu/,TOO,you (one person),pronoun,Pronouns & determiners,audio/words/tu.mp3
+sha,/ʃa/,SHAH,"he, she, they (one person)",pronoun,Pronouns & determiners,audio/words/sha.mp3
+mina,/ˈmi.na/,MEE-nah,"we, us",pronoun,Pronouns & determiners,audio/words/mina.mp3
+tuna,/ˈtu.na/,TOO-nah,you all (more than one),pronoun,Pronouns & determiners,audio/words/tuna.mp3
+shana,/ˈʃa.na/,SHAH-nah,"they, them (more than one)",pronoun,Pronouns & determiners,audio/words/shana.mp3
+eni,/ˈe.ni/,EH-nee,this,determiner,Pronouns & determiners,audio/words/eni.mp3
+ombo,/ˈo.ᵐbo/,OH-mboh,that,determiner,Pronouns & determiners,audio/words/ombo.mp3
+enin,/ˈe.nin/,EH-neen,this one,pronoun,Pronouns & determiners,audio/words/enin.mp3
+ombon,/ˈo.ᵐbon/,OH-mbohn,that one,pronoun,Pronouns & determiners,audio/words/ombon.mp3
+yonde,/ˈjo.ⁿde/,YOH-ndeh,"oneself, self",pronoun,Pronouns & determiners,audio/words/yonde.mp3
+vensha,/ˈven.ʃa/,VEHN-shah,everyone,pronoun,Pronouns & determiners,audio/words/vensha.mp3
+nunsha,/ˈnun.ʃa/,NOON-shah,nobody,pronoun,Pronouns & determiners,audio/words/nunsha.mp3
+tisha,/ˈti.ʃa/,TEE-shah,somebody,pronoun,Pronouns & determiners,audio/words/tisha.mp3
+vente,/ˈven.te/,VEHN-teh,"all, every",determiner,Pronouns & determiners,audio/words/vente.mp3
+tike,/ˈti.ke/,TEE-keh,some,determiner,Pronouns & determiners,audio/words/tike.mp3
+nun,/nun/,NOON,"no, none",determiner,Pronouns & determiners,audio/words/nun.mp3
+naki,/ˈna.ki/,NAH-kee,friend,noun,Family & people,audio/words/naki.mp3
+mamu,/ˈma.mu/,MAH-moo,mother,noun,Family & people,audio/words/mamu.mp3
+bavo,/ˈba.vo/,BAH-voh,father,noun,Family & people,audio/words/bavo.mp3
+ndavu,/ˈⁿda.vu/,NDAH-voo,sibling (brother or sister),noun,Family & people,audio/words/ndavu.mp3
+kowa,/ˈko.wa/,KOH-wah,child,noun,Family & people,audio/words/kowa.mp3
+mbeni,/ˈᵐbe.ni/,MBEH-nee,baby,noun,Family & people,audio/words/mbeni.mp3
+sayo,/ˈsa.jo/,SAH-yoh,"grandparent, elder",noun,Family & people,audio/words/sayo.mp3
+ombe,/ˈo.ᵐbe/,OH-mbeh,"person, human",noun,Family & people,audio/words/ombe.mp3
+mbaku,/ˈᵐba.ku/,MBAH-koo,man,noun,Family & people,audio/words/mbaku.mp3
+nyela,/ˈɲe.la/,NYEH-lah,woman,noun,Family & people,audio/words/nyela.mp3
+vanshe,/ˈvan.ʃe/,VAHN-sheh,spouse (husband or wife),noun,Family & people,audio/words/vanshe.mp3
+ndugaro,/ˈⁿdu.ɡa.ɾo/,NDOO-gah-roh,"family, clan",noun,Family & people,audio/words/ndugaro.mp3
+tomoni,/ˈto.mo.ni/,TOH-moh-nee,neighbour,noun,Family & people,audio/words/tomoni.mp3
+sensa,/ˈsen.sa/,SEHN-sah,teacher,noun,Family & people,audio/words/sensa.mp3
+yomba,/ˈjo.ᵐba/,YOH-mbah,"student, learner",noun,Family & people,audio/words/yomba.mp3
+nkosa,/ˈᵑko.sa/,NKOH-sah,"chief, leader",noun,Family & people,audio/words/nkosa.mp3
+kulani,/ˈku.la.ni/,KOO-lah-nee,"guest, stranger",noun,Family & people,audio/words/kulani.mp3
+pandeso,/ˈpa.ⁿde.so/,PAH-ndeh-soh,"doctor, healer",noun,Family & people,audio/words/pandeso.mp3
+tsurepo,/ˈtsu.ɾe.po/,TSOO-reh-poh,boy,noun,Family & people,audio/words/tsurepo.mp3
+mishalu,/ˈmi.ʃa.lu/,MEE-shah-loo,girl,noun,Family & people,audio/words/mishalu.mp3
+ombera,/ˈo.ᵐbe.ɾa/,OH-mbeh-rah,"people, crowd",noun,Family & people,audio/words/ombera.mp3
+shinzu,/ˈʃi.ⁿzu/,SHEE-nzoo,"king, queen, ruler",noun,Family & people,audio/words/shinzu.mp3
+ravu,/ˈɾa.vu/,RAH-voo,enemy,noun,Family & people,audio/words/ravu.mp3
+kopa,/ˈko.pa/,KOH-pah,head,noun,Body,audio/words/kopa.mp3
+meto,/ˈme.to/,MEH-toh,eye,noun,Body,audio/words/meto.mp3
+mivo,/ˈmi.vo/,MEE-voh,ear,noun,Body,audio/words/mivo.mp3
+nsuna,/ˈⁿsu.na/,NSOO-nah,nose,noun,Body,audio/words/nsuna.mp3
+kuvan,/ˈku.van/,KOO-vahn,mouth,noun,Body,audio/words/kuvan.mp3
+ziva,/ˈzi.va/,ZEE-vah,tooth,noun,Body,audio/words/ziva.mp3
+lemi,/ˈle.mi/,LEH-mee,tongue,noun,Body,audio/words/lemi.mp3
+teru,/ˈte.ɾu/,TEH-roo,hand,noun,Body,audio/words/teru.mp3
+ashiko,/ˈa.ʃi.ko/,AH-shee-koh,"foot, leg",noun,Body,audio/words/ashiko.mp3
+mbudo,/ˈᵐbu.do/,MBOO-doh,arm,noun,Body,audio/words/mbudo.mp3
+kokova,/ˈko.ko.va/,KOH-koh-vah,heart,noun,Body,audio/words/kokova.mp3
+moyani,/ˈmo.ja.ni/,MOH-yah-nee,chest,noun,Body,audio/words/moyani.mp3
+harumbe,/ˈha.ɾu.ᵐbe/,HAH-roo-mbeh,"belly, stomach",noun,Body,audio/words/harumbe.mp3
+seno,/ˈse.no/,SEH-noh,back,noun,Body,audio/words/seno.mp3
+kenu,/ˈke.nu/,KEH-noo,hair,noun,Body,audio/words/kenu.mp3
+havo,/ˈha.vo/,HAH-voh,skin,noun,Body,audio/words/havo.mp3
+nduma,/ˈⁿdu.ma/,NDOO-mah,blood,noun,Body,audio/words/nduma.mp3
+ponzo,/ˈpo.ⁿzo/,POH-nzoh,bone,noun,Body,audio/words/ponzo.mp3
+yubeni,/ˈju.be.ni/,YOO-beh-nee,finger,noun,Body,audio/words/yubeni.mp3
+kava,/ˈka.va/,KAH-vah,face,noun,Body,audio/words/kava.mp3
+nawa,/ˈna.wa/,NAH-wah,neck,noun,Body,audio/words/nawa.mp3
+pumu,/ˈpu.mu/,POO-moo,breath,noun,Body,audio/words/pumu.mp3
+sorevu,/ˈso.ɾe.vu/,SOH-reh-voo,voice,noun,Body,audio/words/sorevu.mp3
+tanga,/ˈta.ᵑɡa/,TAH-ngah,body,noun,Body,audio/words/tanga.mp3
+kwembe,/ˈkʷe.ᵐbe/,KWEH-mbeh,knee,noun,Body,audio/words/kwembe.mp3
+lumo,/ˈlu.mo/,LOO-moh,water,noun,Nature,audio/words/lumo.mp3
+teva,/ˈte.va/,TEH-vah,sun,noun,Nature,audio/words/teva.mp3
+tsulu,/ˈtsu.lu/,TSOO-loo,moon,noun,Nature,audio/words/tsulu.mp3
+hoshin,/ˈho.ʃin/,HOH-sheen,star,noun,Nature,audio/words/hoshin.mp3
+sorano,/ˈso.ɾa.no/,SOH-rah-noh,sky,noun,Nature,audio/words/sorano.mp3
+kumeli,/ˈku.me.li/,KOO-meh-lee,cloud,noun,Nature,audio/words/kumeli.mp3
+amba,/ˈa.ᵐba/,AH-mbah,rain,noun,Nature,audio/words/amba.mp3
+venzu,/ˈve.ⁿzu/,VEH-nzoo,wind,noun,Nature,audio/words/venzu.mp3
+motari,/ˈmo.ta.ɾi/,MOH-tah-ree,fire,noun,Nature,audio/words/motari.mp3
+chira,/ˈtʃi.ɾa/,CHEE-rah,"earth, ground, soil",noun,Nature,audio/words/chira.mp3
+ishondo,/ˈi.ʃo.ⁿdo/,EE-shoh-ndoh,"stone, rock",noun,Nature,audio/words/ishondo.mp3
+yambeli,/ˈja.ᵐbe.li/,YAH-mbeh-lee,mountain,noun,Nature,audio/words/yambeli.mp3
+mbaye,/ˈᵐba.je/,MBAH-yeh,hill,noun,Nature,audio/words/mbaye.mp3
+kawu,/ˈka.wu/,KAH-woo,river,noun,Nature,audio/words/kawu.mp3
+umiro,/ˈu.mi.ɾo/,OO-mee-roh,"sea, ocean",noun,Nature,audio/words/umiro.mp3
+ndiwa,/ˈⁿdi.wa/,NDEE-wah,lake,noun,Nature,audio/words/ndiwa.mp3
+misonga,/ˈmi.so.ᵑɡa/,MEE-soh-ngah,forest,noun,Nature,audio/words/misonga.mp3
+kivu,/ˈki.vu/,KEE-voo,tree,noun,Nature,audio/words/kivu.mp3
+hanelo,/ˈha.ne.lo/,HAH-neh-loh,flower,noun,Nature,audio/words/hanelo.mp3
+nyasivo,/ˈɲa.si.vo/,NYAH-see-voh,grass,noun,Nature,audio/words/nyasivo.mp3
+pashi,/ˈpa.ʃi/,PAH-shee,leaf,noun,Nature,audio/words/pashi.mp3
+mbeyo,/ˈᵐbe.jo/,MBEH-yoh,seed,noun,Nature,audio/words/mbeyo.mp3
+tsuchanzi,/ˈtsu.tʃa.ⁿzi/,TSOO-chah-nzee,sand,noun,Nature,audio/words/tsuchanzi.mp3
+ngura,/ˈᵑɡu.ɾa/,NGOO-rah,thunder,noun,Nature,audio/words/ngura.mp3
+raiko,/ˈɾa.i.ko/,RAH-ee-koh,lightning,noun,Nature,audio/words/raiko.mp3
+yukimbe,/ˈju.ki.ᵐbe/,YOO-kee-mbeh,"snow, ice",noun,Nature,audio/words/yukimbe.mp3
+kirun,/ˈki.ɾun/,KEE-roon,rainbow,noun,Nature,audio/words/kirun.mp3
+shimaro,/ˈʃi.ma.ɾo/,SHEE-mah-roh,island,noun,Nature,audio/words/shimaro.mp3
+ndela,/ˈⁿde.la/,NDEH-lah,"road, path",noun,Nature,audio/words/ndela.mp3
+rondo,/ˈɾo.ⁿdo/,ROH-ndoh,world,noun,Nature,audio/words/rondo.mp3
+velo,/ˈve.lo/,VEH-loh,light,noun,Nature,audio/words/velo.mp3
+kagenu,/ˈka.ɡe.nu/,KAH-geh-noo,shadow,noun,Nature,audio/words/kagenu.mp3
+shuba,/ˈʃu.ba/,SHOO-bah,smoke,noun,Nature,audio/words/shuba.mp3
+nzivo,/ˈⁿzi.vo/,NZEE-voh,desert,noun,Nature,audio/words/nzivo.mp3
+mbowa,/ˈᵐbo.wa/,MBOH-wah,dog,noun,Animals,audio/words/mbowa.mp3
+nekon,/ˈne.kon/,NEH-kohn,cat,noun,Animals,audio/words/nekon.mp3
+simbaru,/ˈsi.ᵐba.ɾu/,SEE-mbah-roo,lion,noun,Animals,audio/words/simbaru.mp3
+tembura,/ˈte.ᵐbu.ɾa/,TEH-mboo-rah,elephant,noun,Animals,audio/words/tembura.mp3
+ndori,/ˈⁿdo.ɾi/,NDOH-ree,bird,noun,Animals,audio/words/ndori.mp3
+sakan,/ˈsa.kan/,SAH-kahn,fish,noun,Animals,audio/words/sakan.mp3
+nyokan,/ˈɲo.kan/,NYOH-kahn,snake,noun,Animals,audio/words/nyokan.mp3
+kuro,/ˈku.ɾo/,KOO-roh,horse,noun,Animals,audio/words/kuro.mp3
+ngomu,/ˈᵑɡo.mu/,NGOH-moo,cow,noun,Animals,audio/words/ngomu.mp3
+mbuzo,/ˈᵐbu.zo/,MBOO-zoh,goat,noun,Animals,audio/words/mbuzo.mp3
+kokora,/ˈko.ko.ɾa/,KOH-koh-rah,chicken,noun,Animals,audio/words/kokora.mp3
+torachi,/ˈto.ɾa.tʃi/,TOH-rah-chee,"leopard, big cat",noun,Animals,audio/words/torachi.mp3
+sarun,/ˈsa.ɾun/,SAH-roon,monkey,noun,Animals,audio/words/sarun.mp3
+pepelo,/ˈpe.pe.lo/,PEH-peh-loh,butterfly,noun,Animals,audio/words/pepelo.mp3
+arinzu,/ˈa.ɾi.ⁿzu/,AH-ree-nzoo,ant,noun,Animals,audio/words/arinzu.mp3
+hachevu,/ˈha.tʃe.vu/,HAH-cheh-voo,bee,noun,Animals,audio/words/hachevu.mp3
+kaeso,/ˈka.e.so/,KAH-eh-soh,frog,noun,Animals,audio/words/kaeso.mp3
+usaki,/ˈu.sa.ki/,OO-sah-kee,rabbit,noun,Animals,audio/words/usaki.mp3
+kamenzo,/ˈka.me.ⁿzo/,KAH-meh-nzoh,turtle,noun,Animals,audio/words/kamenzo.mp3
+pumbu,/ˈpu.ᵐbu/,POO-mboo,hippo,noun,Animals,audio/words/pumbu.mp3
+nakuvi,/ˈna.ku.vi/,NAH-koo-vee,giraffe,noun,Animals,audio/words/nakuvi.mp3
+kitseno,/ˈki.tse.no/,KEE-tseh-noh,fox,noun,Animals,audio/words/kitseno.mp3
+kumazu,/ˈku.ma.zu/,KOO-mah-zoo,bear,noun,Animals,audio/words/kumazu.mp3
+nzoka,/ˈⁿzo.ka/,NZOH-kah,worm,noun,Animals,audio/words/nzoka.mp3
+mbaro,/ˈᵐba.ɾo/,MBAH-roh,crocodile,noun,Animals,audio/words/mbaro.mp3
+ziruka,/ˈzi.ɾu.ka/,ZEE-roo-kah,zebra,noun,Animals,audio/words/ziruka.mp3
+batu,/ˈba.tu/,BAH-too,duck,noun,Animals,audio/words/batu.mp3
+hiyo,/ˈhi.jo/,HEE-yoh,egg,noun,Animals,audio/words/hiyo.mp3
+nyamo,/ˈɲa.mo/,NYAH-moh,animal; meat,noun,Animals,audio/words/nyamo.mp3
+tsubeka,/ˈtsu.be.ka/,TSOO-beh-kah,wing,noun,Animals,audio/words/tsubeka.mp3
+hoyo,/ˈho.jo/,HOH-yoh,tail,noun,Animals,audio/words/hoyo.mp3
+mesha,/ˈme.ʃa/,MEH-shah,"food, meal",noun,Food & drink,audio/words/mesha.mp3
+pan,/pan/,PAHN,bread (loanword),noun,Food & drink,audio/words/pan.mp3
+komezu,/ˈko.me.zu/,KOH-meh-zoo,rice,noun,Food & drink,audio/words/komezu.mp3
+ugeta,/ˈu.ɡe.ta/,OO-geh-tah,"porridge, staple dish",noun,Food & drink,audio/words/ugeta.mp3
+mazivo,/ˈma.zi.vo/,MAH-zee-voh,milk,noun,Food & drink,audio/words/mazivo.mp3
+amandu,/ˈa.ma.ⁿdu/,AH-mah-ndoo,honey,noun,Food & drink,audio/words/amandu.mp3
+shiova,/ˈʃi.o.va/,SHEE-oh-vah,salt,noun,Food & drink,audio/words/shiova.mp3
+ndizo,/ˈⁿdi.zo/,NDEE-zoh,banana,noun,Food & drink,audio/words/ndizo.mp3
+ringo,/ˈɾi.ᵑɡo/,REE-ngoh,fruit,noun,Food & drink,audio/words/ringo.mp3
+mbegulo,/ˈᵐbe.ɡu.lo/,MBEH-goo-loh,bean,noun,Food & drink,audio/words/mbegulo.mp3
+supu,/ˈsu.pu/,SOO-poo,soup (loanword),noun,Food & drink,audio/words/supu.mp3
+chai,/ˈtʃa.i/,CHAH-ee,tea (loanword),noun,Food & drink,audio/words/chai.mp3
+kofi,/ˈko.fi/,KOH-fee,coffee (loanword),noun,Food & drink,audio/words/kofi.mp3
+nomi,/ˈno.mi/,NOH-mee,"drink, beverage",noun,Food & drink,audio/words/nomi.mp3
+yasavo,/ˈja.sa.vo/,YAH-sah-voh,vegetable,noun,Food & drink,audio/words/yasavo.mp3
+mbari,/ˈᵐba.ɾi/,MBAH-ree,"corn, maize",noun,Food & drink,audio/words/mbari.mp3
+tamaro,/ˈta.ma.ɾo/,TAH-mah-roh,tomato,noun,Food & drink,audio/words/tamaro.mp3
+vino,/ˈvi.no/,VEE-noh,"wine, beer",noun,Food & drink,audio/words/vino.mp3
+nyasha,/ˈɲa.ʃa/,NYAH-shah,sugar,noun,Food & drink,audio/words/nyasha.mp3
+ponga,/ˈpo.ᵑɡa/,POH-ngah,"pepper, spice",noun,Food & drink,audio/words/ponga.mp3
+kekin,/ˈke.kin/,KEH-keen,"cake, sweet treat",noun,Food & drink,audio/words/kekin.mp3
+oshu,/ˈo.ʃu/,OH-shoo,oil,noun,Food & drink,audio/words/oshu.mp3
+kavu,/ˈka.vu/,KAH-voo,nut,noun,Food & drink,audio/words/kavu.mp3
+rubu,/ˈɾu.bu/,ROO-boo,mango,noun,Food & drink,audio/words/rubu.mp3
+nzevi,/ˈⁿze.vi/,NZEH-vee,juice,noun,Food & drink,audio/words/nzevi.mp3
+rosen,/ˈɾo.sen/,ROH-sehn,"home, house",noun,Home & objects,audio/words/rosen.mp3
+tobu,/ˈto.bu/,TOH-boo,door,noun,Home & objects,audio/words/tobu.mp3
+madovi,/ˈma.do.vi/,MAH-doh-vee,window,noun,Home & objects,audio/words/madovi.mp3
+ndanzu,/ˈⁿda.ⁿzu/,NDAH-nzoo,room,noun,Home & objects,audio/words/ndanzu.mp3
+kasa,/ˈka.sa/,KAH-sah,roof,noun,Home & objects,audio/words/kasa.mp3
+tesu,/ˈte.su/,TEH-soo,table,noun,Home & objects,audio/words/tesu.mp3
+isun,/ˈi.sun/,EE-soon,chair,noun,Home & objects,audio/words/isun.mp3
+neda,/ˈne.da/,NEH-dah,bed,noun,Home & objects,audio/words/neda.mp3
+ndotari,/ˈⁿdo.ta.ɾi/,NDOH-tah-ree,dream,noun,Home & objects,audio/words/ndotari.mp3
+buko,/ˈbu.ko/,BOO-koh,book (loanword),noun,Home & objects,audio/words/buko.mp3
+penzu,/ˈpe.ⁿzu/,PEH-nzoo,pen,noun,Home & objects,audio/words/penzu.mp3
+kamu,/ˈka.mu/,KAH-moo,paper,noun,Home & objects,audio/words/kamu.mp3
+nyungo,/ˈɲu.ᵑɡo/,NYOO-ngoh,cooking pot,noun,Home & objects,audio/words/nyungo.mp3
+sara,/ˈsa.ɾa/,SAH-rah,"plate, bowl",noun,Home & objects,audio/words/sara.mp3
+kopu,/ˈko.pu/,KOH-poo,cup,noun,Home & objects,audio/words/kopu.mp3
+kifu,/ˈki.fu/,KEE-foo,knife,noun,Home & objects,audio/words/kifu.mp3
+kagivo,/ˈka.ɡi.vo/,KAH-gee-voh,key,noun,Home & objects,audio/words/kagivo.mp3
+nguvo,/ˈᵑɡu.vo/,NGOO-voh,clothes,noun,Home & objects,audio/words/nguvo.mp3
+shatsu,/ˈʃa.tsu/,SHAH-tsoo,shirt,noun,Home & objects,audio/words/shatsu.mp3
+kutsena,/ˈku.tse.na/,KOO-tseh-nah,shoe,noun,Home & objects,audio/words/kutsena.mp3
+bonzo,/ˈbo.ⁿzo/,BOH-nzoh,bag,noun,Home & objects,audio/words/bonzo.mp3
+pesu,/ˈpe.su/,PEH-soo,money,noun,Home & objects,audio/words/pesu.mp3
+simbu,/ˈsi.ᵐbu/,SEE-mboo,phone,noun,Home & objects,audio/words/simbu.mp3
+taya,/ˈta.ja/,TAH-yah,box,noun,Home & objects,audio/words/taya.mp3
+vimbo,/ˈvi.ᵐbo/,VEE-mboh,song,noun,Home & objects,audio/words/vimbo.mp3
+ndumbo,/ˈⁿdu.ᵐbo/,NDOO-mboh,drum,noun,Home & objects,audio/words/ndumbo.mp3
+toro,/ˈto.ɾo/,TOH-roh,"car, vehicle",noun,Home & objects,audio/words/toro.mp3
+mbarau,/ˈᵐba.ɾa.u/,MBAH-rah-oo,boat,noun,Home & objects,audio/words/mbarau.mp3
+kanzi,/ˈka.ⁿzi/,KAH-nzee,"letter, writing",noun,Home & objects,audio/words/kanzi.mp3
+ponto,/ˈpon.to/,POHN-toh,bridge,noun,Home & objects,audio/words/ponto.mp3
+kuyo,/ˈku.jo/,KOO-yoh,village,noun,Home & objects,audio/words/kuyo.mp3
+tawun,/ˈta.wun/,TAH-woon,"town, city",noun,Home & objects,audio/words/tawun.mp3
+ichemba,/ˈi.tʃe.ᵐba/,EE-cheh-mbah,market,noun,Home & objects,audio/words/ichemba.mp3
+sukulin,/ˈsu.ku.lin/,SOO-koo-leen,school (loanword),noun,Home & objects,audio/words/sukulin.mp3
+nambo,/ˈna.ᵐbo/,NAH-mboh,"garden, farm",noun,Home & objects,audio/words/nambo.mp3
+kazo,/ˈka.zo/,KAH-zoh,"work, job",noun,Home & objects,audio/words/kazo.mp3
+rupa,/ˈɾu.pa/,ROO-pah,"picture, image",noun,Home & objects,audio/words/rupa.mp3
+tegamo,/ˈte.ɡa.mo/,TEH-gah-moh,message,noun,Home & objects,audio/words/tegamo.mp3
+tokira,/ˈto.ki.ɾa/,TOH-kee-rah,time,noun,Time,audio/words/tokira.mp3
+hiru,/ˈhi.ɾu/,HEE-roo,day,noun,Time,audio/words/hiru.mp3
+ngoya,/ˈᵑɡo.ja/,NGOH-yah,night,noun,Time,audio/words/ngoya.mp3
+asavi,/ˈa.sa.vi/,AH-sah-vee,morning,noun,Time,audio/words/asavi.mp3
+yuba,/ˈju.ba/,YOO-bah,evening,noun,Time,audio/words/yuba.mp3
+lenzo,/ˈle.ⁿzo/,LEH-nzoh,today,noun,Time,audio/words/lenzo.mp3
+kenshe,/ˈken.ʃe/,KEHN-sheh,tomorrow,noun,Time,audio/words/kenshe.mp3
+kinu,/ˈki.nu/,KEE-noo,yesterday,noun,Time,audio/words/kinu.mp3
+sasan,/ˈsa.san/,SAH-sahn,now,adverb,Time,audio/words/sasan.mp3
+ato,/ˈa.to/,AH-toh,"later, after",adverb,Time,audio/words/ato.mp3
+mae,/ˈma.e/,MAH-eh,"before, earlier",adverb,Time,audio/words/mae.mp3
+vikan,/ˈvi.kan/,VEE-kahn,week,noun,Time,audio/words/vikan.mp3
+tsukeni,/ˈtsu.ke.ni/,TSOO-keh-nee,month,noun,Time,audio/words/tsukeni.mp3
+mwavo,/ˈmʷa.vo/,MWAH-voh,year,noun,Time,audio/words/mwavo.mp3
+imbe,/ˈi.ᵐbe/,EE-mbeh,already,adverb,Time,audio/words/imbe.mp3
+madan,/ˈma.dan/,MAH-dahn,"still, not yet",adverb,Time,audio/words/madan.mp3
+itsun,/ˈi.tsun/,EE-tsoon,always,adverb,Time,audio/words/itsun.mp3
+nunko,/ˈnun.ko/,NOON-koh,never,adverb,Time,audio/words/nunko.mp3
+tamba,/ˈta.ᵐba/,TAH-mbah,sometimes,adverb,Time,audio/words/tamba.mp3
+harovi,/ˈha.ɾo.vi/,HAH-roh-vee,season,noun,Time,audio/words/harovi.mp3
+sau,/ˈsa.u/,SAH-oo,hour,noun,Time,audio/words/sau.mp3
+shiren,/ˈʃi.ɾen/,SHEE-rehn,white,adjective,Colours,audio/words/shiren.mp3
+kuron,/ˈku.ɾon/,KOO-rohn,black,adjective,Colours,audio/words/kuron.mp3
+akan,/ˈa.kan/,AH-kahn,red,adjective,Colours,audio/words/akan.mp3
+aonzu,/ˈa.o.ⁿzu/,AH-oh-nzoo,blue,adjective,Colours,audio/words/aonzu.mp3
+midoro,/ˈmi.do.ɾo/,MEE-doh-roh,green,adjective,Colours,audio/words/midoro.mp3
+kirova,/ˈki.ɾo.va/,KEE-roh-vah,yellow,adjective,Colours,audio/words/kirova.mp3
+chaku,/ˈtʃa.ku/,CHAH-koo,brown,adjective,Colours,audio/words/chaku.mp3
+murena,/ˈmu.ɾe.na/,MOO-reh-nah,purple,adjective,Colours,audio/words/murena.mp3
+pinku,/ˈpin.ku/,PEEN-koo,pink (loanword),adjective,Colours,audio/words/pinku.mp3
+haisa,/ˈha.i.sa/,HAH-ee-sah,grey,adjective,Colours,audio/words/haisa.mp3
+orenzi,/ˈo.ɾe.ⁿzi/,OH-reh-nzee,orange (loanword),adjective,Colours,audio/words/orenzi.mp3
+rangu,/ˈɾa.ᵑɡu/,RAH-ngoo,colour,noun,Colours,audio/words/rangu.mp3
+zana,/ˈza.na/,ZAH-nah,"bright, shining",adjective,Colours,audio/words/zana.mp3
+anzana,/ˈa.ⁿza.na/,AH-nzah-nah,"dark, dim (an- + zana)",adjective,Colours,audio/words/anzana.mp3
+kenaoshi,/ˈke.na.o.ʃi/,KEH-nah-oh-shee,love (kenao + -shi),noun,Emotions & mind,audio/words/kenaoshi.mp3
+rahavo,/ˈɾa.ha.vo/,RAH-hah-voh,"joy, happiness",noun,Emotions & mind,audio/words/rahavo.mp3
+hapi,/ˈha.pi/,HAH-pee,happy (loanword),adjective,Emotions & mind,audio/words/hapi.mp3
+sanshu,/ˈsan.ʃu/,SAHN-shoo,sad,adjective,Emotions & mind,audio/words/sanshu.mp3
+ikaro,/ˈi.ka.ɾo/,EE-kah-roh,anger,noun,Emotions & mind,audio/words/ikaro.mp3
+ikan,/ˈi.kan/,EE-kahn,angry,adjective,Emotions & mind,audio/words/ikan.mp3
+kowan,/ˈko.wan/,KOH-wahn,"afraid, scared",adjective,Emotions & mind,audio/words/kowan.mp3
+tamenu,/ˈta.me.nu/,TAH-meh-noo,"hope, wish",noun,Emotions & mind,audio/words/tamenu.mp3
+pashe,/ˈpa.ʃe/,PAH-sheh,"peace, calm",noun,Emotions & mind,audio/words/pashe.mp3
+chinzo,/ˈtʃi.ⁿzo/,CHEE-nzoh,tired,adjective,Emotions & mind,audio/words/chinzo.mp3
+kunshi,/ˈkun.ʃi/,KOON-shee,feeling,noun,Emotions & mind,audio/words/kunshi.mp3
+umbe,/ˈu.ᵐbe/,OO-mbeh,fear,noun,Emotions & mind,audio/words/umbe.mp3
+hayeni,/ˈha.je.ni/,HAH-yeh-nee,"shame, shyness",noun,Emotions & mind,audio/words/hayeni.mp3
+mbazo,/ˈᵐba.zo/,MBAH-zoh,courage,noun,Emotions & mind,audio/words/mbazo.mp3
+shekushi,/ˈʃe.ku.ʃi/,SHEH-koo-shee,knowledge (shekun + -shi),noun,Emotions & mind,audio/words/shekushi.mp3
+tankan,/ˈtan.kan/,TAHN-kahn,"idea, thought",noun,Emotions & mind,audio/words/tankan.mp3
+kokovan,/ˈko.ko.van/,KOH-koh-vahn,"kind, warm-hearted",adjective,Emotions & mind,audio/words/kokovan.mp3
+nesho,/ˈne.ʃo/,NEH-shoh,worry,noun,Emotions & mind,audio/words/nesho.mp3
+asobu,/ˈa.so.bu/,AH-soh-boo,fun,noun,Emotions & mind,audio/words/asobu.mp3
+roshi,/ˈɾo.ʃi/,ROH-shee,truth,noun,Emotions & mind,audio/words/roshi.mp3
+usori,/ˈu.so.ɾi/,OO-soh-ree,lie (untruth),noun,Emotions & mind,audio/words/usori.mp3
+vela,/ˈve.la/,VEH-lah,"to speak, to say",verb,Verbs,audio/words/vela.mp3
+suri,/ˈsu.ɾi/,SOO-ree,"to see, to look",verb,Verbs,audio/words/suri.mp3
+kenao,/ˈke.na.o/,KEH-nah-oh,to love,verb,Verbs,audio/words/kenao.mp3
+pona,/ˈpo.na/,POH-nah,to go,verb,Verbs,audio/words/pona.mp3
+kuma,/ˈku.ma/,KOO-mah,to come,verb,Verbs,audio/words/kuma.mp3
+ruku,/ˈɾu.ku/,ROO-koo,to eat,verb,Verbs,audio/words/ruku.mp3
+nomba,/ˈno.ᵐba/,NOH-mbah,to drink,verb,Verbs,audio/words/nomba.mp3
+lala,/ˈla.la/,LAH-lah,to sleep,verb,Verbs,audio/words/lala.mp3
+tenda,/ˈte.ⁿda/,TEH-ndah,"to do, to make",verb,Verbs,audio/words/tenda.mp3
+ende,/ˈe.ⁿde/,EH-ndeh,to be (linking verb),verb,Verbs,audio/words/ende.mp3
+nanga,/ˈna.ᵑɡa/,NAH-ngah,to have,verb,Verbs,audio/words/nanga.mp3
+shekun,/ˈʃe.kun/,SHEH-koon,to know,verb,Verbs,audio/words/shekun.mp3
+tanka,/ˈtan.ka/,TAHN-kah,to think,verb,Verbs,audio/words/tanka.mp3
+rinda,/ˈɾi.ⁿda/,REE-ndah,to read,verb,Verbs,audio/words/rinda.mp3
+kateni,/ˈka.te.ni/,KAH-teh-nee,to write,verb,Verbs,audio/words/kateni.mp3
+pumba,/ˈpu.ᵐba/,POO-mbah,"to hear, to listen",verb,Verbs,audio/words/pumba.mp3
+sanga,/ˈsa.ᵑɡa/,SAH-ngah,to sing,verb,Verbs,audio/words/sanga.mp3
+ndina,/ˈⁿdi.na/,NDEE-nah,to dance,verb,Verbs,audio/words/ndina.mp3
+tova,/ˈto.va/,TOH-vah,to give,verb,Verbs,audio/words/tova.mp3
+nyaka,/ˈɲa.ka/,NYAH-kah,"to take, to get",verb,Verbs,audio/words/nyaka.mp3
+nansa,/ˈnan.sa/,NAHN-sah,to want,verb,Verbs,audio/words/nansa.mp3
+ambo,/ˈa.ᵐbo/,AH-mboh,to walk,verb,Verbs,audio/words/ambo.mp3
+ranzu,/ˈɾa.ⁿzu/,RAH-nzoo,to run,verb,Verbs,audio/words/ranzu.mp3
+ketsu,/ˈke.tsu/,KEH-tsoo,to sit,verb,Verbs,audio/words/ketsu.mp3
+teni,/ˈte.ni/,TEH-nee,to stand,verb,Verbs,audio/words/teni.mp3
+akunda,/ˈa.ku.ⁿda/,AH-koo-ndah,to open,verb,Verbs,audio/words/akunda.mp3
+shimbe,/ˈʃi.ᵐbe/,SHEE-mbeh,to close,verb,Verbs,audio/words/shimbe.mp3
+kofu,/ˈko.fu/,KOH-foo,to buy,verb,Verbs,audio/words/kofu.mp3
+uzanda,/ˈu.za.ⁿda/,OO-zah-ndah,to sell,verb,Verbs,audio/words/uzanda.mp3
+wakuro,/ˈwa.ku.ɾo/,WAH-koo-roh,to work,verb,Verbs,audio/words/wakuro.mp3
+yuchi,/ˈju.tʃi/,YOO-chee,to play,verb,Verbs,audio/words/yuchi.mp3
+manavu,/ˈma.na.vu/,MAH-nah-voo,"to learn, to study",verb,Verbs,audio/words/manavu.mp3
+oshena,/ˈo.ʃe.na/,OH-sheh-nah,to teach,verb,Verbs,audio/words/oshena.mp3
+lenda,/ˈle.ⁿda/,LEH-ndah,to help,verb,Verbs,audio/words/lenda.mp3
+mbena,/ˈᵐbe.na/,MBEH-nah,to meet,verb,Verbs,audio/words/mbena.mp3
+kaeri,/ˈka.e.ɾi/,KAH-eh-ree,"to return, to come back",verb,Verbs,audio/words/kaeri.mp3
+tsuka,/ˈtsu.ka/,TSOO-kah,to use,verb,Verbs,audio/words/tsuka.mp3
+nzunda,/ˈⁿzu.ⁿda/,NZOO-ndah,to find,verb,Verbs,audio/words/nzunda.mp3
+ushina,/ˈu.ʃi.na/,OO-shee-nah,to lose,verb,Verbs,audio/words/ushina.mp3
+hazenda,/ˈha.ze.ⁿda/,HAH-zeh-ndah,to begin,verb,Verbs,audio/words/hazenda.mp3
+owanzo,/ˈo.wa.ⁿzo/,OH-wah-nzoh,"to finish, to end",verb,Verbs,audio/words/owanzo.mp3
+matsevu,/ˈma.tse.vu/,MAH-tseh-voo,to wait,verb,Verbs,audio/words/matsevu.mp3
+ikino,/ˈi.ki.no/,EE-kee-noh,to live,verb,Verbs,audio/words/ikino.mp3
+kufanu,/ˈku.fa.nu/,KOO-fah-noo,to die,verb,Verbs,audio/words/kufanu.mp3
+umare,/ˈu.ma.ɾe/,OO-mah-reh,to be born,verb,Verbs,audio/words/umare.mp3
+kuta,/ˈku.ta/,KOO-tah,to cook,verb,Verbs,audio/words/kuta.mp3
+arawa,/ˈa.ɾa.wa/,AH-rah-wah,to wash,verb,Verbs,audio/words/arawa.mp3
+vemba,/ˈve.ᵐba/,VEH-mbah,to fly,verb,Verbs,audio/words/vemba.mp3
+oyonga,/ˈo.jo.ᵑɡa/,OH-yoh-ngah,to swim,verb,Verbs,audio/words/oyonga.mp3
+kakure,/ˈka.ku.ɾe/,KAH-koo-reh,to hide,verb,Verbs,audio/words/kakure.mp3
+pinza,/ˈpi.ⁿza/,PEE-nzah,to choose,verb,Verbs,audio/words/pinza.mp3
+henda,/ˈhe.ⁿda/,HEH-ndah,to change,verb,Verbs,audio/words/henda.mp3
+tsukeba,/ˈtsu.ke.ba/,TSOO-keh-bah,to build,verb,Verbs,audio/words/tsukeba.mp3
+vunzo,/ˈvu.ⁿzo/,VOO-nzoh,to break,verb,Verbs,audio/words/vunzo.mp3
+nzala,/ˈⁿza.la/,NZAH-lah,to be hungry,verb,Verbs,audio/words/nzala.mp3
+kawaki,/ˈka.wa.ki/,KAH-wah-kee,to be thirsty,verb,Verbs,audio/words/kawaki.mp3
+warenzu,/ˈwa.ɾe.ⁿzu/,WAH-reh-nzoo,to laugh,verb,Verbs,audio/words/warenzu.mp3
+nakovi,/ˈna.ko.vi/,NAH-koh-vee,to cry,verb,Verbs,audio/words/nakovi.mp3
+vavi,/ˈva.vi/,VAH-vee,"to call, to name",verb,Verbs,audio/words/vavi.mp3
+ulenza,/ˈu.le.ⁿza/,OO-leh-nzah,to ask,verb,Verbs,audio/words/ulenza.mp3
+kotari,/ˈko.ta.ɾi/,KOH-tah-ree,to answer,verb,Verbs,audio/words/kotari.mp3
+shinzeta,/ˈʃi.ⁿze.ta/,SHEE-nzeh-tah,"to believe, to trust",verb,Verbs,audio/words/shinzeta.mp3
+wasevu,/ˈwa.se.vu/,WAH-seh-voo,to forget,verb,Verbs,audio/words/wasevu.mp3
+obova,/ˈo.bo.va/,OH-boh-vah,to remember,verb,Verbs,audio/words/obova.mp3
+tengana,/ˈte.ᵑɡa.na/,TEH-ngah-nah,to count,verb,Verbs,audio/words/tengana.mp3
+letavo,/ˈle.ta.vo/,LEH-tah-voh,to bring,verb,Verbs,audio/words/letavo.mp3
+tumbo,/ˈtu.ᵐbo/,TOO-mboh,to send,verb,Verbs,audio/words/tumbo.mp3
+kanshi,/ˈkan.ʃi/,KAHN-shee,to feel,verb,Verbs,audio/words/kanshi.mp3
+ngonza,/ˈᵑɡo.ⁿza/,NGOH-nzah,"to stay, to remain",verb,Verbs,audio/words/ngonza.mp3
+vanda,/ˈva.ⁿda/,VAH-ndah,to fight,verb,Verbs,audio/words/vanda.mp3
+ponaku,/ˈpo.na.ku/,POH-nah-koo,"to travel (from pona, to go)",verb,Verbs,audio/words/ponaku.mp3
+usha,/ˈu.ʃa/,OO-shah,to push,verb,Verbs,audio/words/usha.mp3
+vuteni,/ˈvu.te.ni/,VOO-teh-nee,to pull,verb,Verbs,audio/words/vuteni.mp3
+kiri,/ˈki.ɾi/,KEE-ree,to cut,verb,Verbs,audio/words/kiri.mp3
+tsunagi,/ˈtsu.na.ɡi/,TSOO-nah-gee,"to connect, to join",verb,Verbs,audio/words/tsunagi.mp3
+emba,/ˈe.ᵐba/,EH-mbah,to like,verb,Verbs,audio/words/emba.mp3
+kirau,/ˈki.ɾa.u/,KEE-rah-oo,to dislike,verb,Verbs,audio/words/kirau.mp3
+tanomi,/ˈta.no.mi/,TAH-noh-mee,"to ask for, to request",verb,Verbs,audio/words/tanomi.mp3
+ashenda,/ˈa.ʃe.ⁿda/,AH-sheh-ndah,to thank,verb,Verbs,audio/words/ashenda.mp3
+ponu,/ˈpo.nu/,POH-noo,good,adjective,Adjectives,audio/words/ponu.mp3
+mbaya,/ˈᵐba.ja/,MBAH-yah,bad,adjective,Adjectives,audio/words/mbaya.mp3
+ookin,/ˈoː.kin/,OHH-keen,"big, large",adjective,Adjectives,audio/words/ookin.mp3
+chiko,/ˈtʃi.ko/,CHEE-koh,"small, little",adjective,Adjectives,audio/words/chiko.mp3
+nagavu,/ˈna.ɡa.vu/,NAH-gah-voo,long,adjective,Adjectives,audio/words/nagavu.mp3
+mizi,/ˈmi.zi/,MEE-zee,short,adjective,Adjectives,audio/words/mizi.mp3
+takan,/ˈta.kan/,TAH-kahn,"tall, high",adjective,Adjectives,audio/words/takan.mp3
+hikun,/ˈhi.kun/,HEE-koon,low,adjective,Adjectives,audio/words/hikun.mp3
+atsun,/ˈa.tsun/,AH-tsoon,hot,adjective,Adjectives,audio/words/atsun.mp3
+samun,/ˈsa.mun/,SAH-moon,cold,adjective,Adjectives,audio/words/samun.mp3
+ndenzi,/ˈⁿde.ⁿzi/,NDEH-nzee,new,adjective,Adjectives,audio/words/ndenzi.mp3
+kale,/ˈka.le/,KAH-leh,old (things),adjective,Adjectives,audio/words/kale.mp3
+sayon,/ˈsa.jon/,SAH-yohn,"old (people), elderly",adjective,Adjectives,audio/words/sayon.mp3
+wakeni,/ˈwa.ke.ni/,WAH-keh-nee,young,adjective,Adjectives,audio/words/wakeni.mp3
+kiresa,/ˈki.ɾe.sa/,KEE-reh-sah,beautiful,adjective,Adjectives,audio/words/kiresa.mp3
+seyo,/ˈse.jo/,SEH-yoh,clean,adjective,Adjectives,audio/words/seyo.mp3
+nzuro,/ˈⁿzu.ɾo/,NZOO-roh,ugly,adjective,Adjectives,audio/words/nzuro.mp3
+rakan,/ˈɾa.kan/,RAH-kahn,"fast, quick",adjective,Adjectives,audio/words/rakan.mp3
+osovu,/ˈo.so.vu/,OH-soh-voo,slow,adjective,Adjectives,audio/words/osovu.mp3
+nguvan,/ˈᵑɡu.van/,NGOO-vahn,strong,adjective,Adjectives,audio/words/nguvan.mp3
+yowan,/ˈjo.wan/,YOH-wahn,weak,adjective,Adjectives,audio/words/yowan.mp3
+amana,/ˈa.ma.na/,AH-mah-nah,sweet,adjective,Adjectives,audio/words/amana.mp3
+nigan,/ˈni.ɡan/,NEE-gahn,bitter,adjective,Adjectives,audio/words/nigan.mp3
+tamesu,/ˈta.me.su/,TAH-meh-soo,"delicious, tasty",adjective,Adjectives,audio/words/tamesu.mp3
+omon,/ˈo.mon/,OH-mohn,heavy,adjective,Adjectives,audio/words/omon.mp3
+karun,/ˈka.ɾun/,KAH-roon,light (in weight),adjective,Adjectives,audio/words/karun.mp3
+mbingi,/ˈᵐbi.ᵑɡi/,MBEE-ngee,"many, much",adjective,Adjectives,audio/words/mbingi.mp3
+dogeni,/ˈdo.ɡe.ni/,DOH-geh-nee,"few, a little",adjective,Adjectives,audio/words/dogeni.mp3
+telen,/ˈte.len/,TEH-lehn,full,adjective,Adjectives,audio/words/telen.mp3
+tupan,/ˈtu.pan/,TOO-pahn,empty,adjective,Adjectives,audio/words/tupan.mp3
+kombo,/ˈko.ᵐbo/,KOH-mboh,"crooked, wrong",adjective,Adjectives,audio/words/kombo.mp3
+sawan,/ˈsa.wan/,SAH-wahn,"right, correct",adjective,Adjectives,audio/words/sawan.mp3
+rahin,/ˈɾa.hin/,RAH-heen,easy,adjective,Adjectives,audio/words/rahin.mp3
+ngumo,/ˈᵑɡu.mo/,NGOO-moh,"hard, difficult",adjective,Adjectives,audio/words/ngumo.mp3
+kashin,/ˈka.ʃin/,KAH-sheen,"clever, wise",adjective,Adjectives,audio/words/kashin.mp3
+bakeru,/ˈba.ke.ɾu/,BAH-keh-roo,foolish,adjective,Adjectives,audio/words/bakeru.mp3
+tsuyo,/ˈtsu.jo/,TSOO-yoh,brave,adjective,Adjectives,audio/words/tsuyo.mp3
+shizen,/ˈʃi.zen/,SHEE-zehn,quiet,adjective,Adjectives,audio/words/shizen.mp3
+urasa,/ˈu.ɾa.sa/,OO-rah-sah,"noisy, loud",adjective,Adjectives,audio/words/urasa.mp3
+tsuro,/ˈtsu.ɾo/,TSOO-roh,sharp,adjective,Adjectives,audio/words/tsuro.mp3
+nyororo,/ˈɲo.ɾo.ɾo/,NYOH-roh-roh,"soft, smooth",adjective,Adjectives,audio/words/nyororo.mp3
+katavu,/ˈka.ta.vu/,KAH-tah-voo,hard (to touch),adjective,Adjectives,audio/words/katavu.mp3
+vena,/ˈve.na/,VEH-nah,wet,adjective,Adjectives,audio/words/vena.mp3
+kawan,/ˈka.wan/,KAH-wahn,dry,adjective,Adjectives,audio/words/kawan.mp3
+tayan,/ˈta.jan/,TAH-yahn,far,adjective,Adjectives,audio/words/tayan.mp3
+chikan,/ˈtʃi.kan/,CHEE-kahn,"near, close",adjective,Adjectives,audio/words/chikan.mp3
+muhenzo,/ˈmu.he.ⁿzo/,MOO-heh-nzoh,important,adjective,Adjectives,audio/words/muhenzo.mp3
+samo,/ˈsa.mo/,SAH-moh,same,adjective,Adjectives,audio/words/samo.mp3
+tofa,/ˈto.fa/,TOH-fah,different,adjective,Adjectives,audio/words/tofa.mp3
+pekun,/ˈpe.kun/,PEH-koon,"alone, only",adjective,Adjectives,audio/words/pekun.mp3
+hondo,/ˈho.ⁿdo/,HOH-ndoh,"true, real",adjective,Adjectives,audio/words/hondo.mp3
+tanoshu,/ˈta.no.ʃu/,TAH-noh-shoo,"fun, enjoyable",adjective,Adjectives,audio/words/tanoshu.mp3
+pashen,/ˈpa.ʃen/,PAH-shehn,"peaceful, calm",adjective,Adjectives,audio/words/pashen.mp3
+tazen,/ˈta.zen/,TAH-zehn,rich,adjective,Adjectives,audio/words/tazen.mp3
+masukun,/ˈma.su.kun/,MAH-soo-koon,poor,adjective,Adjectives,audio/words/masukun.mp3
+nani,/ˈna.ni/,NAH-nee,who?,question word,Question words,audio/words/nani.mp3
+nanu,/ˈna.nu/,NAH-noo,what?,question word,Question words,audio/words/nanu.mp3
+dokenu,/ˈdo.ke.nu/,DOH-keh-noo,where?,question word,Question words,audio/words/dokenu.mp3
+itsuna,/ˈi.tsu.na/,EE-tsoo-nah,when?,question word,Question words,audio/words/itsuna.mp3
+nazeka,/ˈna.ze.ka/,NAH-zeh-kah,why?,question word,Question words,audio/words/nazeka.mp3
+dovu,/ˈdo.vu/,DOH-voo,how?,question word,Question words,audio/words/dovu.mp3
+ngapo,/ˈᵑɡa.po/,NGAH-poh,how many? how much?,question word,Question words,audio/words/ngapo.mp3
+doren,/ˈdo.ɾen/,DOH-rehn,which?,question word,Question words,audio/words/doren.mp3
+ya,/ja/,YAH,question particle (end of sentence),particle,Question words,audio/words/ya.mp3
+-ka,/ka/,kah,subject marker,particle,Grammar words,audio/words/ka_suffix.mp3
+-ro,/ɾo/,roh,object marker (also the destination of motion verbs),particle,Grammar words,audio/words/ro_suffix.mp3
+-ni,/ni/,nee,"at, in, on (place); to (a person)",particle,Grammar words,audio/words/ni_suffix.mp3
+-ngo,/ᵑɡo/,ngoh,"of, 's (possession)",particle,Grammar words,audio/words/ngo_suffix.mp3
+-te,/te/,teh,"with, by means of",particle,Grammar words,audio/words/te_suffix.mp3
+-ra,/ɾa/,rah,from,particle,Grammar words,audio/words/ra_suffix.mp3
+-mo,/mo/,moh,"also, too",particle,Grammar words,audio/words/mo_suffix.mp3
+na,/na/,NAH,and,conjunction,Grammar words,audio/words/na.mp3
+au,/ˈa.u/,AH-oo,or,conjunction,Grammar words,audio/words/au.mp3
+demba,/ˈde.ᵐba/,DEH-mbah,but,conjunction,Grammar words,audio/words/demba.mp3
+kuwen,/ˈku.wen/,KOO-wehn,because,conjunction,Grammar words,audio/words/kuwen.mp3
+kamen,/ˈka.men/,KAH-mehn,if,conjunction,Grammar words,audio/words/kamen.mp3
+sho,/ʃo/,SHOH,"so, therefore",conjunction,Grammar words,audio/words/sho.mp3
+o-,/o/,oh,past tense,prefix,Grammar words,audio/words/o_prefix.mp3
+i-,/i/,ee,future tense,prefix,Grammar words,audio/words/i_prefix.mp3
+ne-,/ne/,neh,not (negation),prefix,Grammar words,audio/words/ne_prefix.mp3
+-nde,/ⁿde/,ndeh,-ing (ongoing action),suffix,Grammar words,audio/words/nde_suffix.mp3
+-ta,/ta/,tah,have done (completed action),suffix,Grammar words,audio/words/ta_suffix.mp3
+-yo,/jo/,yoh,command (imperative),suffix,Grammar words,audio/words/yo_suffix.mp3
+-nan,/nan/,nahn,want to (on a verb),suffix,Grammar words,audio/words/nan_suffix.mp3
+-kan,/kan/,kahn,"can, be able to (on a verb)",suffix,Grammar words,audio/words/kan_suffix.mp3
+ba-,/ba/,bah,"plural for living things (people, animals)",prefix,Grammar words,audio/words/ba_prefix.mp3
+ma-,/ma/,mah,plural for things and ideas,prefix,Grammar words,audio/words/ma_prefix.mp3
+an-,/an/,ahn,opposite of (an + adjective),prefix,Grammar words,audio/words/an_prefix.mp3
+-mba,/ᵐba/,mbah,person who does (agent),suffix,Grammar words,audio/words/mba_suffix.mp3
+-ndo,/ⁿdo/,ndoh,place for (doing),suffix,Grammar words,audio/words/ndo_suffix.mp3
+-ko,/ko/,koh,"small, dear (diminutive)",suffix,Grammar words,audio/words/ko_suffix.mp3
+-shi,/ʃi/,shee,"-ness, abstract noun",suffix,Grammar words,audio/words/shi_suffix.mp3
+-n,/n̩/,n,-ly (adjective to adverb; -an after a final n),suffix,Grammar words,audio/words/n_suffix.mp3
+-me,/me/,meh,-th (ordinal: ena-me = first),suffix,Grammar words,audio/words/me_suffix.mp3
+sanza,/ˈsa.ⁿza/,SAH-nzah,very,adverb,Grammar words,audio/words/sanza.mp3
+kinzo,/ˈki.ⁿzo/,KEE-nzoh,more,adverb,Grammar words,audio/words/kinzo.mp3
+chu,/tʃu/,CHOO,less,adverb,Grammar words,audio/words/chu.mp3
+pivo,/ˈpi.vo/,PEE-voh,again,adverb,Grammar words,audio/words/pivo.mp3
+tenzo,/ˈte.ⁿzo/,TEH-nzoh,together,adverb,Grammar words,audio/words/tenzo.mp3
+hapen,/ˈha.pen/,HAH-pehn,here,adverb,Grammar words,audio/words/hapen.mp3
+hoko,/ˈho.ko/,HOH-koh,there,adverb,Grammar words,audio/words/hoko.mp3
+uevo,/ˈu.e.vo/,OO-eh-voh,"above, on top of",position word,Grammar words,audio/words/uevo.mp3
+shitan,/ˈʃi.tan/,SHEE-tahn,"below, under",position word,Grammar words,audio/words/shitan.mp3
+ndanin,/ˈⁿda.nin/,NDAH-neen,inside,position word,Grammar words,audio/words/ndanin.mp3
+sotun,/ˈso.tun/,SOH-toon,outside,position word,Grammar words,audio/words/sotun.mp3
+mbelan,/ˈᵐbe.lan/,MBEH-lahn,in front of,position word,Grammar words,audio/words/mbelan.mp3
+nyumo,/ˈɲu.mo/,NYOO-moh,behind,position word,Grammar words,audio/words/nyumo.mp3
+pamba,/ˈpa.ᵐba/,PAH-mbah,"next to, beside",position word,Grammar words,audio/words/pamba.mp3
+kenzo,/ˈke.ⁿzo/,KEH-nzoh,"maybe, perhaps",adverb,Grammar words,audio/words/kenzo.mp3
+kwelan,/ˈkʷe.lan/,KWEH-lahn,"really, truly",adverb,Grammar words,audio/words/kwelan.mp3
+dake,/ˈda.ke/,DAH-keh,"only, just",adverb,Grammar words,audio/words/dake.mp3
+zevo,/ˈze.vo/,ZEH-voh,zero (0),number,Numbers,audio/words/zevo.mp3
+ena,/ˈe.na/,EH-nah,one (1),number,Numbers,audio/words/ena.mp3
+tuvi,/ˈtu.vi/,TOO-vee,two (2),number,Numbers,audio/words/tuvi.mp3
+sanu,/ˈsa.nu/,SAH-noo,three (3),number,Numbers,audio/words/sanu.mp3
+kato,/ˈka.to/,KAH-toh,four (4),number,Numbers,audio/words/kato.mp3
+pemba,/ˈpe.ᵐba/,PEH-mbah,five (5),number,Numbers,audio/words/pemba.mp3
+ndesi,/ˈⁿde.si/,NDEH-see,six (6),number,Numbers,audio/words/ndesi.mp3
+seba,/ˈse.ba/,SEH-bah,seven (7),number,Numbers,audio/words/seba.mp3
+aito,/ˈa.i.to/,AH-ee-toh,eight (8),number,Numbers,audio/words/aito.mp3
+nayo,/ˈna.jo/,NAH-yoh,nine (9),number,Numbers,audio/words/nayo.mp3
+tenga,/ˈte.ᵑɡa/,TEH-ngah,ten (10),number,Numbers,audio/words/tenga.mp3
+hanzu,/ˈha.ⁿzu/,HAH-nzoo,hundred (100),number,Numbers,audio/words/hanzu.mp3
+tausen,/ˈta.u.sen/,TAH-oo-sehn,thousand (1000),number,Numbers,audio/words/tausen.mp3
+mbelo,/ˈᵐbe.lo/,MBEH-loh,hello,expression,Greetings & expressions,audio/words/mbelo.mp3
+rambe,/ˈɾa.ᵐbe/,RAH-mbeh,goodbye,expression,Greetings & expressions,audio/words/rambe.mp3
+asanko,/ˈa.san.ko/,AH-sahn-koh,thank you,expression,Greetings & expressions,audio/words/asanko.mp3
+pela,/ˈpe.la/,PEH-lah,please,expression,Greetings & expressions,audio/words/pela.mp3
+sumanzi,/ˈsu.ma.ⁿzi/,SOO-mah-nzee,"sorry, excuse me",expression,Greetings & expressions,audio/words/sumanzi.mp3
+kalimbe,/ˈka.li.ᵐbe/,KAH-lee-mbeh,welcome,expression,Greetings & expressions,audio/words/kalimbe.mp3
+eya,/ˈe.ja/,EH-yah,yes,expression,Greetings & expressions,audio/words/eya.mp3
+ndao,/ˈⁿda.o/,NDAH-oh,no,expression,Greetings & expressions,audio/words/ndao.mp3
+daizen,/ˈda.i.zen/,DAH-ee-zehn,"it's okay, no problem",expression,Greetings & expressions,audio/words/daizen.mp3
+oyan,/ˈo.jan/,OH-yahn,wow!,expression,Greetings & expressions,audio/words/oyan.mp3
+gambe,/ˈɡa.ᵐbe/,GAH-mbeh,"good luck, you can do it",expression,Greetings & expressions,audio/words/gambe.mp3
+hayo,/ˈha.jo/,HAH-yoh,"okay, alright",expression,Greetings & expressions,audio/words/hayo.mp3
+lalanga,/ˈla.la.ᵑɡa/,LAH-lah-ngah,see you later,expression,Greetings & expressions,audio/words/lalanga.mp3
+tevambelo,/ˈte.va.ᵐbe.lo/,TEH-vah-mbeh-loh,good morning (teva + mbelo),expression,Greetings & expressions,audio/words/tevambelo.mp3
+ngoyapashe,/ˈᵑɡo.ja.pa.ʃe/,NGOH-yah-pah-sheh,good night (ngoya + pashe),expression,Greetings & expressions,audio/words/ngoyapashe.mp3
+kunin,/ˈku.nin/,KOO-neen,"country, land",noun,Places & society,audio/words/kunin.mp3
+velaro,/ˈve.la.ɾo/,VEH-lah-roh,language,noun,Places & society,audio/words/velaro.mp3
+ndimba,/ˈⁿdi.ᵐba/,NDEE-mbah,name,noun,Places & society,audio/words/ndimba.mp3
+dunyo,/ˈdu.ɲo/,DOO-nyoh,place,noun,Places & society,audio/words/dunyo.mp3
+shambeni,/ˈʃa.ᵐbe.ni/,SHAH-mbeh-nee,field,noun,Places & society,audio/words/shambeni.mp3
+hosha,/ˈho.ʃa/,HOH-shah,hospital,noun,Places & society,audio/words/hosha.mp3
+vanzo,/ˈva.ⁿzo/,VAH-nzoh,"shop, store",noun,Places & society,audio/words/vanzo.mp3
+kanda,/ˈka.ⁿda/,KAH-ndah,"temple, sacred place",noun,Places & society,audio/words/kanda.mp3
+matsenge,/ˈma.tse.ᵑɡe/,MAH-tseh-ngeh,"festival, party",noun,Places & society,audio/words/matsenge.mp3
+mitsu,/ˈmi.tsu/,MEE-tsoo,"crossroads, meeting point",noun,Places & society,audio/words/mitsu.mp3
+sanzo,/ˈsa.ⁿzo/,SAH-nzoh,game,noun,Places & society,audio/words/sanzo.mp3
+hadevu,/ˈha.de.vu/,HAH-deh-voo,story,noun,Places & society,audio/words/hadevu.mp3
+serikan,/ˈse.ɾi.kan/,SEH-ree-kahn,government,noun,Places & society,audio/words/serikan.mp3
+tauna,/ˈta.u.na/,TAH-oo-nah,gift,noun,Places & society,audio/words/tauna.mp3
+sofu,/ˈso.fu/,SOH-foo,"ancestor, spirit",noun,Places & society,audio/words/sofu.mp3
+velanu,/ˈve.la.nu/,VEH-lah-noo,"Velanu, the language (vela 'speak' + nu 'word')",noun,Word-building examples,audio/words/velanu.mp3
+nu,/nu/,NOO,word,noun,Word-building examples,audio/words/nu.mp3
+velamba,/ˈve.la.ᵐba/,VEH-lah-mbah,speaker (vela + -mba),noun,Word-building examples,audio/words/velamba.mp3
+rukundo,/ˈɾu.ku.ⁿdo/,ROO-koo-ndoh,"restaurant, eating place (ruku + -ndo)",noun,Word-building examples,audio/words/rukundo.mp3
+lalando,/ˈla.la.ⁿdo/,LAH-lah-ndoh,bedroom (lala + -ndo),noun,Word-building examples,audio/words/lalando.mp3
+manavundo,/ˈma.na.vu.ⁿdo/,MAH-nah-voo-ndoh,classroom (manavu + -ndo),noun,Word-building examples,audio/words/manavundo.mp3
+sangamba,/ˈsa.ᵑɡa.ᵐba/,SAH-ngah-mbah,singer (sanga + -mba),noun,Word-building examples,audio/words/sangamba.mp3
+nakiko,/ˈna.ki.ko/,NAH-kee-koh,"buddy, little friend (naki + -ko)",noun,Word-building examples,audio/words/nakiko.mp3
+ponushi,/ˈpo.nu.ʃi/,POH-noo-shee,goodness (ponu + -shi),noun,Word-building examples,audio/words/ponushi.mp3
+rosenko,/ˈɾo.sen.ko/,ROH-sehn-koh,"hut, small house (rosen + -ko)",noun,Word-building examples,audio/words/rosenko.mp3
+anponu,/ˈan.po.nu/,AHN-poh-noo,not good (an- + ponu),adjective,Word-building examples,audio/words/anponu.mp3
+lumochai,/ˈlu.mo.tʃa.i/,LOO-moh-chah-ee,"weak tea, warm drink (lumo + chai)",noun,Word-building examples,audio/words/lumochai.mp3
+tevahiru,/ˈte.va.hi.ɾu/,TEH-vah-hee-roo,sunny day (teva + hiru),noun,Word-building examples,audio/words/tevahiru.mp3
+lumondori,/ˈlu.mo.ⁿdo.ɾi/,LOO-moh-ndoh-ree,water bird (lumo + ndori),noun,Word-building examples,audio/words/lumondori.mp3
+ndotandela,/ˈⁿdo.ta.ⁿde.la/,NDOH-tah-ndeh-lah,imagination (ndotari 'dream' + ndela 'path'),noun,Word-building examples,audio/words/ndotandela.mp3
+wakuromba,/ˈwa.ku.ɾo.ᵐba/,WAH-koo-roh-mbah,worker (wakuro + -mba),noun,Word-building examples,audio/words/wakuromba.mp3
+rindamba,/ˈɾi.ⁿda.ᵐba/,REE-ndah-mbah,reader (rinda + -mba),noun,Word-building examples,audio/words/rindamba.mp3
+pumbashi,/ˈpu.ᵐba.ʃi/,POO-mbah-shee,attention (pumba + -shi),noun,Word-building examples,audio/words/pumbashi.mp3
+chikoko,/ˈtʃi.ko.ko/,CHEE-koh-koh,tiny thing (chiko + -ko),noun,Word-building examples,audio/words/chikoko.mp3
+zanan,/ˈza.nan/,ZAH-nahn,brightly (zana + -n),adverb,Word-building examples,audio/words/zanan.mp3
+rakanan,/ˈɾa.ka.nan/,RAH-kah-nahn,quickly (rakan + -n),adverb,Word-building examples,audio/words/rakanan.mp3
+tsukamba,/ˈtsu.ka.ᵐba/,TSOO-kah-mbah,user (tsuka + -mba),noun,Word-building examples,audio/words/tsukamba.mp3
+mbenando,/ˈᵐbe.na.ⁿdo/,MBEH-nah-ndoh,meeting place (mbena + -ndo),noun,Word-building examples,audio/words/mbenando.mp3
+kenaomba,/ˈke.na.o.ᵐba/,KEH-nah-oh-mbah,sweetheart (kenao + -mba),noun,Word-building examples,audio/words/kenaomba.mp3
+ankiresa,/ˈan.ki.ɾe.sa/,AHN-kee-reh-sah,"plain, not beautiful (an- + kiresa)",adjective,Word-building examples,audio/words/ankiresa.mp3
+rosenmesha,/ˈɾo.sen.me.ʃa/,ROH-sehn-meh-shah,home cooking (rosen + mesha),noun,Word-building examples,audio/words/rosenmesha.mp3

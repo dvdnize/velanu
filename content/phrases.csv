@@ -1,0 +1,65 @@
+type,velanu,english,audio_file
+phrase,Mbelo!,Hello!,audio/phrases/phrase_01.mp3
+phrase,Tevambelo!,Good morning!,audio/phrases/phrase_02.mp3
+phrase,Ngoyapashe.,Good night.,audio/phrases/phrase_03.mp3
+phrase,Kalimbe!,Welcome!,audio/phrases/phrase_04.mp3
+phrase,Tu-ka dovu ende ya?,How are you? (lit. 'You how are?'),audio/phrases/phrase_05.mp3
+phrase,"Mi-ka ponu ende, asanko.","I'm good, thank you.",audio/phrases/phrase_06.mp3
+phrase,Tu-ngo ndimba-ka nanu ende ya?,What is your name?,audio/phrases/phrase_07.mp3
+phrase,Mi-ngo ndimba-ka Devido ende.,My name is David. (Names are adapted to Velanu sounds: David → Devido.),audio/phrases/phrase_08.mp3
+phrase,Asanko sanza!,Thank you very much!,audio/phrases/phrase_09.mp3
+phrase,Sumanzi.,Sorry. / Excuse me.,audio/phrases/phrase_10.mp3
+phrase,Mi-ka Velanu-ro manavu-nde.,I am learning Velanu.,audio/phrases/phrase_11.mp3
+phrase,Tu-ka Velanu-ro vela-kan ya?,Can you speak Velanu?,audio/phrases/phrase_12.mp3
+phrase,Mi-ka Velanu-ro dogeni vela-kan.,I can speak a little Velanu.,audio/phrases/phrase_13.mp3
+phrase,"Pela, pivo vela-yo.",Please say it again.,audio/phrases/phrase_14.mp3
+phrase,Mi-ka ne-shekun.,I don't know.,audio/phrases/phrase_15.mp3
+phrase,Mi-ka lumo-ro nomba-nan.,I want to drink water.,audio/phrases/phrase_16.mp3
+phrase,Rukundo-ka dokenu ende ya?,Where is the restaurant?,audio/phrases/phrase_17.mp3
+phrase,Eni-ka ngapo ende ya?,How much is this?,audio/phrases/phrase_18.mp3
+phrase,Mi-ka tu-ro kenao.,I love you.,audio/phrases/phrase_19.mp3
+phrase,Tu-ka naki ponu ende.,You are a good friend.,audio/phrases/phrase_20.mp3
+phrase,Mi-ka nzala-nde.,I'm hungry.,audio/phrases/phrase_21.mp3
+phrase,Mina-ka tenzo i-pona ya?,Shall we go together?,audio/phrases/phrase_22.mp3
+phrase,Mi-ka tu-ro suri.,I see you.,audio/phrases/phrase_23.mp3
+phrase,Mi-ngo naki-ka rosen-ro i-pona.,My friend will go home.,audio/phrases/phrase_24.mp3
+phrase,Mi-ka lumo-ro o-kenao.,I loved the water.,audio/phrases/phrase_25.mp3
+phrase,Mi-ka sha-ro o-ne-suri.,I didn't see him / her.,audio/phrases/phrase_26.mp3
+phrase,Daizen!,No problem! / It's okay!,audio/phrases/phrase_27.mp3
+phrase,Gambe!,Good luck! / You can do it!,audio/phrases/phrase_28.mp3
+phrase,Lalanga!,See you later!,audio/phrases/phrase_29.mp3
+phrase,Rambe!,Goodbye!,audio/phrases/phrase_30.mp3
+number,zevo,0,audio/phrases/number_31.mp3
+number,ena,1,audio/phrases/number_32.mp3
+number,tuvi,2,audio/phrases/number_33.mp3
+number,sanu,3,audio/phrases/number_34.mp3
+number,kato,4,audio/phrases/number_35.mp3
+number,pemba,5,audio/phrases/number_36.mp3
+number,ndesi,6,audio/phrases/number_37.mp3
+number,seba,7,audio/phrases/number_38.mp3
+number,aito,8,audio/phrases/number_39.mp3
+number,nayo,9,audio/phrases/number_40.mp3
+number,tenga,10,audio/phrases/number_41.mp3
+number,tenga na ena,11,audio/phrases/number_42.mp3
+number,tenga na tuvi,12,audio/phrases/number_43.mp3
+number,tenga na sanu,13,audio/phrases/number_44.mp3
+number,tenga na kato,14,audio/phrases/number_45.mp3
+number,tenga na pemba,15,audio/phrases/number_46.mp3
+number,tenga na ndesi,16,audio/phrases/number_47.mp3
+number,tenga na seba,17,audio/phrases/number_48.mp3
+number,tenga na aito,18,audio/phrases/number_49.mp3
+number,tenga na nayo,19,audio/phrases/number_50.mp3
+number,tuvi tenga,20,audio/phrases/number_51.mp3
+number,tuvi tenga na ena,21,audio/phrases/number_52.mp3
+number,sanu tenga na pemba,35,audio/phrases/number_53.mp3
+number,hanzu,100,audio/phrases/number_54.mp3
+number,tuvi hanzu pemba tenga,250,audio/phrases/number_55.mp3
+number,tausen,1000,audio/phrases/number_56.mp3
+number,tuvi tausen tuvi tenga na ndesi,2026,audio/phrases/number_57.mp3
+story,"Hiru ena-ni, teva-ka lumo-ni o-vela:","One day, the sun said to the water:",audio/phrases/story_58.mp3
+story,“Mi-ka ookin na zana ende. Tu-ka chiko ende.”,“I am big and bright. You are small.”,audio/phrases/story_59.mp3
+story,"Lumo-ka o-warenzu, na o-vela:",The water laughed and said:,audio/phrases/story_60.mp3
+story,"“Mi-ka tu-ngo velo-ro nyaka, na amba-ro henda.","“I take your light, and I turn into rain.",audio/phrases/story_61.mp3
+story,"Amba-ka ma-hanelo-ro na ma-kivu-ro lenda. Sho, mina-ka tenzo wakuro.”",Rain helps the flowers and the trees. So we work together.”,audio/phrases/story_62.mp3
+story,"Teva-ka o-pumba, na kenaoshi-ro o-kanshi.","The sun listened, and felt love.",audio/phrases/story_63.mp3
+story,"Kinu-mo, lenzo-mo, kenshe-mo, sha-ka lumo-ngo naki ende.","Yesterday, today and tomorrow, it is the water's friend.",audio/phrases/story_64.mp3

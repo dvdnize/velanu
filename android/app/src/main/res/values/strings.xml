@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Velanu</string>
+    <string name="title_activity_main">Velanu</string>
+    <string name="package_name">com.velanu.learn</string>
+    <string name="custom_url_scheme">com.velanu.learn</string>
+</resources>
